@@ -17,6 +17,7 @@ After your account has been set up, you will receive an email with your username
 3. Click _Login_ or hit the _Enter_ key
 
 ## Changing Your Password
+[YouTube Video](https://youtu.be/weme9KAqr30)
 
 The Internet is not always a friendly place, and it is **critical** that you change your initial password right away. It's never a good idea for someone else to know your password (including the person who sent it to you) and it shouldn't be left in your inbox.
 
