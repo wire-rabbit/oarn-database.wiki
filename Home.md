@@ -5,4 +5,5 @@ This guide to the OARN database is for non-technical users of the program. It ma
 ## Table of Contents
 
 1. [Getting Started](https://github.com/wire-rabbit/oarn-database/wiki/Getting-Started)
+
 _About the project, changing your password, what to do if you forget your password_
