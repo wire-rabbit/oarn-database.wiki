@@ -1,1 +1,1 @@
-_Only randomly generated demonstration data appears in this documentation, whether in screenshots or in the text._
+_All client data appearing in this documentation was randomly generated._
