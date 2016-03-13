@@ -55,3 +55,23 @@ You can enter the full name either as _Jane Smith_ or as _Smith, Jane_. The data
 * Child (or Adult) fuzzy search
 
 This option is a little different. It expects the search to be an individual's full name in a format like _Jane Smith_, but will also include close spellings. For example, _Jane Smith_ would also find _Jane Smythe_. This is a useful option if you're trying to find potential duplicate records or simply don't recall the exact spelling of a client's name.
+
+## The Family Panel
+
+Once you have selected one of the search results by clicking it, all of the families that client is linked to will appear in the family panel:
+
+![Family panel](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-panel-basic.png)
+
+Any given adult or child record may be linked to multiple family records. This might happen, for example, when a child is in foster care. Both the child's biological family and his or her foster family might be in the system. In that case, both family records will appear at the top of the family panel when the child's record is selected in the search results.
+
+The family records display the family ID number followed by the name of the family's primary caregiver.
+
+When you click on one of the family records, the adults and children linked to that family appear below:
+
+![Expanded family panel](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-panel-expanded.png)
+
+In addition, the family details appear in the details panel to the right. This includes the case manager history, address details, and the family notes:
+
+![Basic family details view](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-details-basic.png)
+
+Notice also that as you select a family, an adult, or a child that the toolbar options along the top change as well.
