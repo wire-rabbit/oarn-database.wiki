@@ -31,3 +31,27 @@ _Note: The examples here, as in all of the documentation, are from the demo orga
 Each record in the search results panel shows the person's unique ID followed by his or her name. You can find out a little more about a record by hovering your mouse over it:
 
 ![Search results hover details](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/search-results-hover.png)
+
+The person's gender and date of birth are always shown, and if the search result is for a family's primary caregiver that fact will be displayed as well.
+
+There are several different ways to search:
+
+* Family by ID
+
+As described above, this pulls up every child or adult record linked to the family.
+
+* Child (or Adult) by ID
+
+_If you know the Person ID this will pull up that individual's record._
+
+* Child (or Adult) by full name
+
+You can enter the full name either as _Jane Smith_ or as _Smith, Jane_. The database will return partial matches, too. For example, you can search for _S, J_ to find any record with a last name beginning with 'S' and a first name beginning with 'J'. (This is a useful trick if you only remember part of the name or are unsure of its spelling.)
+
+* Child (or Adult) by last name
+
+* Child (or Adult) by first name
+
+* Child (or Adult) fuzzy search
+
+This option is a little different. It expects the search to be an individual's full name in a format like _Jane Smith_, but will also include close spellings. For example, _Jane Smith_ would also find _Jane Smythe_. This is a useful option if you're trying to find potential duplicate records or simply don't recall the exact spelling of a client's name.
