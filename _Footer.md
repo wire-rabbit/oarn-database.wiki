@@ -1,1 +1,1 @@
-_All screenshots in this documentation display randomly generated data only._
+_Only randomly generated demonstration data appears in this documentation._
