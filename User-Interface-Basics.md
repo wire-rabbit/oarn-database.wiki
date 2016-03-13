@@ -74,4 +74,4 @@ In addition, the family details appear in the details panel to the right. This i
 
 ![Basic family details view](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-details-basic.png)
 
-Notice also that as you select a family, an adult, or a child that the toolbar options along the top change as well.
+Notice also that as you select a family, an adult, or a child that the toolbar options along the top change as well. The child assessments menu, for example, is only available when a child record has been selected.
