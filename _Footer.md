@@ -1,1 +1,1 @@
-_All client data appearing in this documentation was randomly generated._
+_All client data appearing in this documentation was randomly generated and is in no way linked to actual clients at any OARN agency._
