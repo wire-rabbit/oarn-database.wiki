@@ -1,3 +1,4 @@
+[YouTube Video](https://youtu.be/K_USxmdtBWo)
 ## Panels
 
 The user interface is divided into a toolbar that runs along the top and three panels that divide the screen. From left-to-right they are:
