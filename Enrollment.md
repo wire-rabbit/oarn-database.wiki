@@ -38,10 +38,18 @@ You can change the program, location, open date, or close date by updating the v
 
 Because service level records are linked to family enrollment records and are program specific, changing the program type of a family enrollment record will delete all of the related service level records. (Changing the site or service dates for a family enrollment record is always safe and won't touch any related service level or individual enrollment records.)
 
-To delete a family enrollment record, click the _X_ button next to the save button. This will delete any service level or individual enrollment records linked to the record you're deleting, so be careful.
+To delete a family enrollment record, click the _X_ button next to the save button. You'll be asked to confirm the deletion, but if you continue this will delete any service level or individual enrollment records linked to that family enrollment record, so be careful.
 
 ### Individual Enrollment
 
-Zippy
+Clicking the _Select_ button a family enrollment record allows you to drill down into the service level and enrollment details:
+
+![Empty individual enrollment control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/individual-enrollment-empty.png)
+
+Notice that under the family enrollment section, it says: _Selected Program: Therapeutic Classroom: 01/01/2016 - Present_ 
+
+This line will always show you which family enrollment record you have selected. *When a family has been enrolled in several programs it's very important to verify that you've selected the correct family enrollment record before adding individual enrollment or service level details.*
+
+
 
 ### Service Levels
