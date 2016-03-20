@@ -93,6 +93,7 @@ To delete a service level click the _X_ button next to the save button.
 ### Closing a Family's Enrollment
 
 When a family leaves the agency and is no longer receiving services it's important to follow these three steps:
-1) Enter a close date in each family enrollment record.
-2) For every family enrollment record, add a close date to each individual enrollment record.
-3) If the program has service levels, add a close date to each of the service level records.
+
+1. Enter a close date in each family enrollment record.
+2. For every family enrollment record, add a close date to each individual enrollment record.
+3. If the program has service levels, add a close date to each of the service level records.
