@@ -26,9 +26,19 @@ You can see that there are currently no enrollment records for this family. Clic
 
 We need to choose the program and site from the dropdown lists and enter an open date. If the family is currently enrolled, simply leave the close date blank. Click _Create Record_ to confirm. You'll see a message that the new family enrollment record has been created. From there you can either enter another record or click _Close_ to return to the enrollment page.
 
-> Always include a site when creating a family enrollment record. Many reports require that the data be broken out by location, and without that detail the family may not be included accurately. For classroom based programs, use the site of the classroom. For home based programs, usually you would use the office of the home visitor. Ask your supervisor if you aren't sure what value to use.
+**Always include a location when creating a family enrollment record.** Many reports require that the data be broken out by location, and without that detail the family may not be counted accurately. For classroom based programs, use the site of the classroom. For home based programs, usually you would use the office of the home visitor. Ask your supervisor if you aren't sure which value to use.
 
+Now we have a family enrollment record we can work with:
 
+![Family enrollment record](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-enrollment.png)
+
+You can change the program, location, open date, or close date by updating the value in the control and clicking the save button (the disk on the right). If you change the program, you'll see a warning that reads:
+
+[https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-enrollment-warning.png](Service level loss warning)
+
+Because service level records are linked to family enrollment records and are program specific, changing the program type of a family enrollment record will delete all of the related service level records. (Changing the site or service dates for a family enrollment record is always safe and won't touch any related service level or individual enrollment records.)
+
+To delete a family enrollment record, click the _X_ button next to the save button. This will delete any service level or individual enrollment records linked to the record you're deleting, so be careful.
 
 ### Individual Enrollment
 
