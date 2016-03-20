@@ -48,7 +48,17 @@ Clicking the _Select_ button a family enrollment record allows you to drill down
 
 Notice that under the family enrollment section, it says: _Selected Program: Therapeutic Classroom: 01/01/2016 - Present_ 
 
-This line will always show you which family enrollment record you have selected. *When a family has been enrolled in several programs it's very important to verify that you've selected the correct family enrollment record before adding individual enrollment or service level details.*
+This line will always show you which family enrollment record you have selected. **When a family has been enrolled in several programs it's very important to verify that you've selected the correct family enrollment record before adding individual enrollment or service level details.**
+
+To add an individual enrollment record, click the plus sign just as with the family enrollment records above.
+
+The first field to complete in the add-record popup is to select the family member:
+
+![Select family member](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/individual-enrollment-family-members.png)
+
+In addition to the person ID and name, you'll see _(child)_ in parentheses next to the names of any children.
+
+After selecting the individual from the dropdown list, enter the open date and (if necessary) the close date. The open date is required, but the close date is only needed if the person is no longer receiving services. The dates do not need to match the family enrollment record, but they should not begin before the family was enrolled or end after the family enrollment record's close date.
 
 
 
