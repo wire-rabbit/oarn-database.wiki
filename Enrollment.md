@@ -1,0 +1,27 @@
+## Enrollment
+
+Enrollment records describe how children, adults, and families as a whole receive services. They tell us what kind of services were delivered (the program), when services began, when they ended, and who received them. 
+
+_Handling enrollment records correctly is probably the single most important data entry task in the database_. Even if every other piece of data is entered correctly, if the enrollment data is missing or incomplete the family will not be counted correctly in most reports.
+
+The database looks at enrollment in two different ways. First, it looks at the family as a whole. Family enrollment is where we can say that a family is enrolled in Therapeutic Classroom services, in Outreach, or in some other program. 
+
+We can also drill down into a family enrollment record to see which family members are receiving services. If we have a family with two parents and three children in the database, the family might be enrolled in Outreach, but if we drill down to the individual enrollment records, we can see which of the family members are actually receiving services. We might find one individual enrollment record for the mother and another individual enrollment record for one of the children, for example. 
+
+The individual enrollment records also let us look at how who receives services changes over time. In the example above, if the family was enrolled in Outreach from April 1, 2010, we could see that the mother has been enrolled over the whole period since that date, that one of the older siblings was enrolled from April 1, 2010 through November 20, 2013, and a younger sibling from November 20, 2013 on.
+
+This lets us take a bird's eye view of the family in the reports, and see that they have been enrolled consistently since 2010, but we can also dig into the details and see how the services for that family have changed as well. 
+
+Some programs also have service levels. These are like family enrollment records in that they apply to the family as a whole and not to individual family members. Service levels can be thought of as sub-programs. For example, some agencies have a Basic and an Intensive service level for Outreach. A family could be enrolled over several years in Outreach and, during that time, change from Basic to Intensive.
+
+### Family Enrollment
+
+After selecting a family in the family panel, you'll see an enrollment button appear in the menu bar:
+
+![Empty family enrollment control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-enrollment-empty.png)
+
+### Individual Enrollment
+
+Zippy
+
+### Service Levels
