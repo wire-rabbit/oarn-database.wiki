@@ -16,9 +16,15 @@ Some programs also have service levels. These are like family enrollment records
 
 ### Family Enrollment
 
-After selecting a family in the family panel, you'll see an enrollment button appear in the menu bar:
+After selecting a family in the family panel, you'll see an enrollment button appear in the menu bar. Clicking this will bring you to the enrollment details screen:
 
 ![Empty family enrollment control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-enrollment-empty.png)
+
+You can see that there are currently no enrollment records for this family. Click the blue-and-white plus sign to add a new enrollment record. In this case we will enroll the family in Therapeutic Classroom services beginning on January 1, 2016:
+
+![New family enrollment popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/new-family-enrollment.png)
+
+We need to choose the program and site from the dropdown lists and enter an open date. If the family is currently enrolled, simply leave the close date blank. Click _Create Record_ to confirm. You'll see a message that the new family enrollment record has been created. From there you can either enter another record or click _Close_ to return to the enrollment page.
 
 ### Individual Enrollment
 
