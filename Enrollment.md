@@ -26,6 +26,10 @@ You can see that there are currently no enrollment records for this family. Clic
 
 We need to choose the program and site from the dropdown lists and enter an open date. If the family is currently enrolled, simply leave the close date blank. Click _Create Record_ to confirm. You'll see a message that the new family enrollment record has been created. From there you can either enter another record or click _Close_ to return to the enrollment page.
 
+> Always include a site when creating a family enrollment record. Many reports require that the data be broken out by location, and without that detail the family may not be included accurately. For classroom based programs, use the site of the classroom. For home based programs, usually you would use the office of the home visitor. Ask your supervisor if you aren't sure what value to use.
+
+
+
 ### Individual Enrollment
 
 Zippy
