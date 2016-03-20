@@ -60,6 +60,39 @@ In addition to the person ID and name, you'll see _(child)_ in parentheses next 
 
 After selecting the individual from the dropdown list, enter the open date and (if necessary) the close date. The open date is required, but the close date is only needed if the person is no longer receiving services. The dates do not need to match the family enrollment record, but they should not begin before the family was enrolled or end after the family enrollment record's close date.
 
+Just as above, you can make changes to the individual enrollment record directly in the control and save your changes by clicking the blue save button on the right. 
 
+To delete an individual enrollment record, click the _X_ button next to the save button.
 
 ### Service Levels
+
+Not all programs use this feature, and it's possible that your agency has not set up services levels for any of its programs. In that case this section can simply be ignored. Ask your supervisor if you're not sure.
+
+If you do use service levels, they can be best thought of as sub-programs. They are linked to family enrollment records and describe slight changes to the kind of service the family is receiving. For example, a family enrolled in Outreach might spend its first three months in a Basic service level and then move to an Intensive service level for another six months. The family would be enrolled in Outreach for the entire nine months, but would have two service level records linked to it.
+
+Here is an example of what would be seen when selecting an Outreach family enrollment record at an agency that uses service levels:
+
+![Service level control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/service-level-empty.png) 
+
+You can see that the individual enrollment control is below the service level control and that the _Selected Program_ description is under the family enrollment control.
+
+To add a service level, click the plus sign. In the popup that appears, select the service level, the open date, and (if necessary) the close date:
+
+![Service level popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/basic-service-level-popup.png)
+
+In this case we've added a service level record that began on the open date of the family's enrollment in Outreach, but ended on December 31. If we add another record for the remaining time, enrolling the family in the intensive service level, we end up with something like this:
+
+![Two service level records](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/service-levels-two-records.png)
+
+This lets us see that the family has been enrolled in Outreach since September 1, 2015 and that during that time they were in the Basic service level until the end of the year and have been enrolled in the Intensive service level since January 1, 2016.
+
+To change a service level simply make the change directly in the control and click the blue disk icon. 
+
+To delete a service level click the _X_ button next to the save button.
+
+### Closing a Family's Enrollment
+
+When a family leaves the agency and is no longer receiving services it's important to follow these three steps:
+1) Enter a close date in each family enrollment record.
+2) For every family enrollment record, add a close date to each individual enrollment record.
+3) If the program has service levels, add a close date to each of the service level records.
