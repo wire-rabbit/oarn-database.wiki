@@ -11,3 +11,7 @@ This guide to the OARN database is for non-technical users of the program. It ma
 2. [User Interface Basics](https://github.com/wire-rabbit/oarn-database/wiki/User-Interface-Basics)
 
     _Layout, searching, and pulling up family details_
+
+3. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
+
+    _Family, individual, and service-level enrollment_
