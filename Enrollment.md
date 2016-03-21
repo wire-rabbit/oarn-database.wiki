@@ -1,3 +1,5 @@
+[YouTube Video](https://youtu.be/6SduVrmmKy8)
+
 ## Enrollment
 
 Enrollment records describe how children, adults, and families as a whole receive services. They tell us what kind of services were delivered (the program), when services began, when they ended, and who received them. 
