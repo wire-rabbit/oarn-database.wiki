@@ -12,6 +12,10 @@ This guide to the OARN database is for non-technical users of the program. It ma
 
     _Layout, searching, and pulling up family details_
 
-3. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
+3. [Family Details](https://github.com/wire-rabbit/oarn-database/wiki/Family-Details)
+
+    _Case managers, addresses, and family notes_
+
+4. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
 
     _Family, individual, and service-level enrollment_
