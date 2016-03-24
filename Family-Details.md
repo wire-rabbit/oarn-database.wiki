@@ -15,3 +15,21 @@ Each of these controls is discussed in the sections below.
 The case manager control appears at the top of the family details and displays the name of the staff person currently assigned to the family.
 
 ![Case manager control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/case-manager-basic.png)
+
+To assign a case manager or edit the case manager history, click the pencil to the right of the control. The window that pops up is arranged in two sections:
+
+![Case manager list](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/case-manager-list.png)
+
+The top section is a list of every case manager the family has ever been assigned, with the most recent at the top. Each list item has the name of the case manager, the begin and end dates of his or her assignment to the family, and two buttons - a disk to save and an _X_ to delete the record.
+
+Beneath the list you will see _New Case Manager_ followed by one more row. This row only has one button, a plus sign, to the right.
+
+To assign a new case manager to the family, in this bottom row select the name from the dropdown and add a start date. If the case manager is currently assigned to the family, leave the end date blank. Then, to confirm the addition, click the plus sign.
+
+A popup message will let you know that the record was created successfully, and the record will appear in the list above. 
+
+To end the case manager's assignment, select and end date in that row and click the blue disk to save your changes. If the family has no open case manager records assigned to it, the most recent will appear on the family details panel.
+
+It is possible to assign more than one case manager at a time to a given family. For reporting purposes, if multiple case manager records have dates that overlap (or no end dates at all) each one will typically be included. 
+
+When you have finished editing or adding case manager records, click _OK_ to close the control. 
