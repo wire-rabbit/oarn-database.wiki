@@ -33,3 +33,11 @@ To end the case manager's assignment, select and end date in that row and click 
 It is possible to assign more than one case manager at a time to a given family. For reporting purposes, if multiple case manager records have dates that overlap (or no end dates at all) each one will typically be included. 
 
 When you have finished editing or adding case manager records, click _OK_ to close the control. 
+
+### Addresses
+
+![Primary address control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-basic.png)
+
+![New address popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-new.png)
+
+![Editing family addresses](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-edit.png)
