@@ -36,8 +36,20 @@ When you have finished editing or adding case manager records, click _OK_ to clo
 
 ### Addresses
 
+Beneath the case manager control is the family's primary address:
+
 ![Primary address control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-basic.png)
 
+A single family record may have several addresses linked to it, but only one at a time can be marked as the primary address. The control displays the current primary address.
+
+To add a new address, click the blue and white plus sign. A popup will appear with the address details:
+
 ![New address popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-new.png)
+
+Most of the form fields are self-explanatory. but a few details are important to note:
+
+1. It is important to include the county where possible. Reports frequently aggregate data by county.
+2. The _primary address_ checkbox determines which residence is displayed in the control. Checking this box will uncheck it for every other address linked to this family record.
+3. The _residence end date_ is optional. It indicates the last date a family was associated with this address.
 
 ![Editing family addresses](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-edit.png)
