@@ -41,9 +41,21 @@ The most current relationship record is displayed on the family details panel:
 
 ![Adult family relationship details](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/adult-family-relationship-basic.png)
 
-To edit, add, or delete a relationship record, click the pencil icon. The popup that appears displays all of the relationship records between this adult and the selected family at the top and, at the bottom, displays a control where new relationship records can be created.
+To edit, add, or delete a relationship record, click the pencil icon. The popup that appears displays all of the relationship records between this adult and the selected family at the top and, at the bottom, displays a control where new relationship records can be created:
 
 ![Adult family relationship edit popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/adult-family-relationship-modify.png)
+
+To delete a record, click the _X_ next to it. **Use caution:** To appear in the search results, a person _must_ be linked to a family. If you delete the last relationship record a person has to any family, they will no longer appear in a search. (In that case, you will need to create a link to another family through the _Family Options_ menu for them to appear in the search results again.)
+
+To modify a record, make your changes directly in the record and then click the disk icon to the right to save.
+
+To add a new record, fill the form out below _New Adult-Family Relationship Record_ and click the blue and white plus sign icon.
+
+For each family record there is exactly one adult set as the primary. If you check this box it will uncheck it for any other family relationship records. If you try to uncheck the primary caregiver box rather than assigning it to someone else, an error will result and the database will reject the change.
+
+When you've finished making any changes, deletions, or additions, click _Cancel_.
+
+
 
 ### Languages
 
