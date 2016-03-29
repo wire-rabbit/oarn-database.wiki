@@ -71,4 +71,14 @@ To delete a record, click the _X_ next to the record.
 
 ### Telephone Numbers
 
+The telephone numbers control is very similar to the languages control. It has the list of telephone records at the top and a form to add a new telephone number at the bottom, beneath _New Telephone Number_:
+
+![Telephone numbers control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/telephone-control.png)
+
+To modify a record, simply make the change directly in the field and click the disk icon to the right.
+
+To delete a record, click the _X_ next to the record.
+
+To add a new telephone number, enter the number, select a type from the dropdown, and then click the blue-and-white plus sign.
+
 ### Email Addresses
