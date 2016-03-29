@@ -42,4 +42,16 @@ Language proficiency records are handled identically in both child and adult rec
 
 [https://github.com/wire-rabbit/oarn-database/wiki/Adult-Details#languages](https://github.com/wire-rabbit/oarn-database/wiki/Adult-Details#languages)
 
-### Classroom Assignment
+### Class Assignment
+
+To assign a child to a class, use the _Assign to Class_ control:
+
+![Classroom assignment control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/classroom-assignment.png)
+
+Select the classroom and class from the drop down menus and enter first date of the assignment. Then click _Schedule Class_. A class schedule will then appear in the _Class Schedule_ control:
+
+![Class schedule control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/class-schedule.png)
+
+At first the default class schedule will appear. In the screenshot above, class is held Monday, Wednesday, and Friday. If the child has a schedule that doesn't match the default (e.g., if the child isn't scheduled to attend Fridays even though class is held that day for other children), change the checkboxes as appropriate. If the child is no longer in the class, add an end date. After making any changes, click the save disk.
+
+To delete a class schedule record, click the _X_ next to the record.
