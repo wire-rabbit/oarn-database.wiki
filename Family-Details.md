@@ -63,3 +63,17 @@ It will be highlighted in blue and the address details will appear below:
 ![Editing family addresses](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-edit.png)
 
 After making any changes to the address, click _Save Changes_.  When you're finished, click _Close_.
+
+### Family Notes
+
+The family notes control is very simple. Just click the control to select it and begin typing:
+
+![Family notes](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/family-notes.png)
+
+There are several buttons along the top of the control: 
+
+* The blue left and right arrow buttons offer undo and redo functionality, although the browser's built-in undo/redo features should work as well.
+
+* The disk button saves your work. While it's gray there are no changes to save. After editing the notes, the disk will turn blue. You can click to save or, if no action is taken, the changes will be saved after fifteen seconds of inactivity. Hovering your mouse over the save button will display the time of the last save in a tooltip.
+
+* Clicking the clock icon will add a timestamp with your username to the notes.
