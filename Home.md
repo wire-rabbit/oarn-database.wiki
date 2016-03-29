@@ -16,6 +16,10 @@ This guide to the OARN database is for non-technical users of the program. It ma
 
     _Case managers, addresses, and family notes_
 
-4. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
+4. [Adult Details](https://github.com/wire-rabbit/oarn-database/wiki/Adult-Details)
+
+    _Person details, demographics, adult-family relationship records, language proficiencies, telephone numbers, and email addresses_
+
+... [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
 
     _Family, individual, and service-level enrollment_
