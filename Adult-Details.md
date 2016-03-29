@@ -82,3 +82,13 @@ To delete a record, click the _X_ next to the record.
 To add a new telephone number, enter the number, select a type from the dropdown, and then click the blue-and-white plus sign.
 
 ### Email Addresses
+
+The email control follows the same pattern we've seen above for languages and telephone numbers. The list of email addresses is at the top and a form for adding a new email address is at the bottom:
+
+![Email control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/email-control.png)
+T
+o modify a record, make the change directly in the field and click the disk icon to the right.
+
+To delete a record, click the _X_ next to the record.
+
+To add a new email address, enter the address, select a type from the dropdown, and then click the blue-and-white plus sign.
