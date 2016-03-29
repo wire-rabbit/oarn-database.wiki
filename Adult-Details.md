@@ -27,13 +27,23 @@ The OARN database uses the federal categories for race and ethnicity, represente
 
 Several agencies requested a separate _Multiracial_ option, but it is equivalent (and preferable) to simply check more than one option when necessary.
 
-_Unreported_ is an option that allows us to distinguish between an individual who has declined to respond and demographics were reported but not entered.
+_Unreported_ is an option that allows us to distinguish between an individual who has declined to respond and demographics that were reported but not entered.
 
 If the _Other_ checkbox is checked, the _Other Details_ text box must be completed and vice-versa.
 
 To save your changes, click the disk icon. After fifteen seconds of inactivity, changes will be saved automatically.
 
 ### Family Relationship Details
+
+Each adult is linked to a family by one or more relationship records. Each relationship record defines the adult's role in the family, such as 'Biological Mother', and has optional begin and end dates. 
+
+The most current relationship record is displayed on the family details panel:
+
+![Adult family relationship details](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/adult-family-relationship-basic.png)
+
+To edit, add, or delete a relationship record, click the pencil icon. The popup that appears displays all of the relationship records between this adult and the selected family at the top and, at the bottom, displays a control where new relationship records can be created.
+
+![Adult family relationship edit popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/adult-family-relationship-modify.png)
 
 ### Languages
 
