@@ -52,4 +52,14 @@ Most of the form fields are self-explanatory. but a few details are important to
 2. The _primary address_ checkbox determines which residence is displayed in the control. Checking this box will uncheck it for every other address linked to this family record.
 3. The _residence end date_ is optional. It indicates the last date a family was associated with this address.
 
+To create the record and link it to the family, click _Create Record_. Once you have completed entering the address records for the family, click the _Close_ button.
+
+To view the family's address history, make changes to an address, or to delete an address click the pencil icon. In the window that pops up, each address linked to the family appears in the top of the control. 
+
+To delete an address, click the _X_ to its right. To change an address, select it with the mouse. 
+
+It will be highlighted in blue and the address details will appear below:
+
 ![Editing family addresses](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/primary-address-edit.png)
+
+After making any changes to the address, click _Save Changes_.  When you're finished, click _Close_.
