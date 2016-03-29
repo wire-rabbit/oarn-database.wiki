@@ -21,6 +21,18 @@ Note that if you change the person's name, this is not immediately reflected in 
 
 ### Demographics
 
+The OARN database uses the federal categories for race and ethnicity, represented as a series of checkboxes:
+
+![Demographics control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/person-demographics.png)
+
+Several agencies requested a separate _Multiracial_ option, but it is equivalent (and preferable) to simply check more than one option when necessary.
+
+_Unreported_ is an option that allows us to distinguish between an individual who has declined to respond and demographics were reported but not entered.
+
+If the _Other_ checkbox is checked, the _Other Details_ text box must be completed and vice-versa.
+
+To save your changes, click the disk icon. After fifteen seconds of inactivity, changes will be saved automatically.
+
 ### Family Relationship Details
 
 ### Languages
