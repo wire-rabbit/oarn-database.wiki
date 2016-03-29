@@ -20,6 +20,10 @@ This guide to the OARN database is for non-technical users of the program. It ma
 
     _Person details, demographics, adult-family relationship records, language proficiencies, telephone numbers, and email addresses_
 
-... [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
+5. [Child Details](https://github.com/wire-rabbit/oarn-database/wiki/Child-Details)
+
+    _Person details, demographics, child-family relationship records, language proficiencies, and classroom assignment_
+
+6. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
 
     _Family, individual, and service-level enrollment_
