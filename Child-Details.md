@@ -20,7 +20,25 @@ The race and ethnicity control is also the same for both adults and children. Pl
 
 ### Family Relationship Details
 
+Every child record is linked to one or more families by a relationship record that describes the child's role in the family (e.g., 'Biological', 'Foster') and, optionally, beginning and end dates for the relationship. This is useful when describing, for example, the history of a child in foster care. A child can also have several relationships to the same family over time, as in the case of a foster child who is later adopted.
+
+On the details panel the control displays the most current child-family relationship:
+
+![Child Family Relationship Control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/child-family-relationship-basic.png)
+
+To view or modify the relationship history, click the pencil icon. In the popup that appears, the relationship history appears at the top and a form to add a new relationship record appears at the bottom:
+
+![Child-Family Relationship History](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/child-family-relationship-modify.png)
+
+To add a new relationship record, fill out the begin and end date (both are optional) and the relationship type and then click the plus sign icon to create the record.
+
+To modify a record, make your changes directly in the record and then click the disk icon to the right to save.
+
+To delete a record, click the X next to it. **Use caution**: To appear in the search results, a person must be linked to a family. If you delete the last relationship record a person has to any family, they will no longer appear in a search. (In that case, you will need to create a link to another family through the Family Options menu for them to appear in the search results again.)
+
 ### Languages
+
+Language proficiency records are handled identically in both child and adult records. Please see:
 
 [https://github.com/wire-rabbit/oarn-database/wiki/Adult-Details#languages](https://github.com/wire-rabbit/oarn-database/wiki/Adult-Details#languages)
 
