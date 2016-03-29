@@ -55,9 +55,19 @@ For each family record there is exactly one adult set as the primary. If you che
 
 When you've finished making any changes, deletions, or additions, click _Cancel_.
 
-
-
 ### Languages
+
+The languages control is very simple:
+
+![Languages control](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/languages-control.png)
+
+The top section of the control lists every language proficiency record for this adult. The lower section, beneath _New Language Proficiency Record_, is a form where a new record can be added. 
+
+To add a new record select the language, the proficiency type, and (optionally) any notes. Then click the blue and white plus sign icon.
+
+To modify a language record, change the field you want to modify and then click the disk icon to the right.
+
+To delete a record, click the _X_ next to the record.
 
 ### Telephone Numbers
 
