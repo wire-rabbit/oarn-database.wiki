@@ -31,3 +31,7 @@ This guide to the OARN database is for non-technical users of the program. It ma
 7. [Home Visits](https://github.com/wire-rabbit/oarn-database/wiki/Home-Visits)
 
     _Home visit details and notes_
+
+8. [Contact Log](https://github.com/wire-rabbit/oarn-database/wiki/Contact-Log)
+
+    _Contact log details and notes_
