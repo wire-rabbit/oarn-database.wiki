@@ -1,6 +1,6 @@
 ## Home Visits
 
-A home visit record describe a single visit by a home visitor to a family. Each record includes the name of the visitor, the location type (e.g., 'On-site', 'Home'), the length of the visit in minutes, the date of the visit, and notes.
+A home visit record describes a single visit by a home visitor to a family. Each record includes the name of the visitor, the location type (e.g., 'On-site', 'Home'), the length of the visit in minutes, the date of the visit, and notes.
 
 To view the home visits for a family, select the family in the family panel and then click the _Home Visits_ button in the toolbar.
 
