@@ -10,7 +10,7 @@ The list of contacts, most recent first, appears at the top:
 
 To add a new contact log record, click the blue-and-white plus sign icon. In the popup that appears, select the employee making the contact, the family member, the length of the contact in minutes, and the contact date:
 
-![New contact log record popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/contact-log-control.png)
+![New contact log record popup](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/contact-log-new.png)
 
 Click _Create Record_ to add the record and then _Close_ to return to the control.
 
