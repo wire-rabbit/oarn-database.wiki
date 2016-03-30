@@ -27,3 +27,7 @@ This guide to the OARN database is for non-technical users of the program. It ma
 6. [Enrollment](https://github.com/wire-rabbit/oarn-database/wiki/Enrollment)
 
     _Family, individual, and service-level enrollment_
+
+7. [Home Visits](https://github.com/wire-rabbit/oarn-database/wiki/Home-Visits)
+
+    _Home visit details and notes_
