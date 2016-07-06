@@ -12,8 +12,6 @@ A physical classroom is different from a class. A class has a schedule, like Mon
 
 Now that we have a physical classroom record, we can add a class to it:
 
-1. Click _Select_ next to the physical classroom record. A new control will appear below, listing all of the classes in this classroom:
-
-![Classroom Selected No Classes](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/classrom-selected-no-classes.png)
+1. Click _Select_ next to the physical classroom record. A new control will appear below, listing all of the classes in this classroom: ![Classroom Selected No Classes](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/classrom-selected-no-classes.png)
 
 2. x
