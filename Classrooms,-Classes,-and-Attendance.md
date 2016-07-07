@@ -43,3 +43,23 @@ You may notice that the checkboxes for the days of the week match those of the c
 At this point, we can take attendance by going to _Options_ and selecting _Attendance_:
 
 ![Setting the Attendance Date](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/attendance-set-date.png)
+
+Here we've selected a Wednesday after the start date for the child we've assigned to the class. Attendance is taken separately for each class in each classroom. As before, changing the value in the dropdown menu for _Classroom_ also changes the available values in the _Class_ dropdown.
+
+Once the date, class and classroom have been selected, click _View Attendance Details_. A new control, _Attendance Detail_ will appear in the popup:
+
+![Attendance Before Record Creation](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/attendance-no-record.png)
+
+The classroom, class, and date are displayed, but at the moment no attendance records for that day exist. To create them, click the _Refresh Attendance Records_ button. A warning will appear, asking you to confirm the action. If you click _Yes_ to the warning, all of the attendance records for that class on that day will be deleted (here they don't yet exist) and recreated based on which children the system expects to attend.
+
+After clicking _Yes_ to the warning, each child assigned to the class for that day will appear under _Attendance Detail_:
+
+![Attendance Detail](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/full-attendance.png)
+
+In this case we have only assigned one child. If more children were scheduled to attend, they would appear in the same place. Every child will start out with either _Attended_ under _Status_ or _Not Scheduled_ if, when assigning the child to the class, one of the days of the week class is held was unchecked.
+
+To take attendance, simply go through the list and change the status for children who did not attend.
+
+Click the blue disk icon to save changes. (Unsaved changes will be saved automatically after 15 seconds of inactivity.)
+
+At that point, attendance for that class has been taken and the data will be available for reporting.
