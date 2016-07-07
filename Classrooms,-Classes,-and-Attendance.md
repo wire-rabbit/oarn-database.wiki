@@ -27,3 +27,19 @@ Now that we have a classroom with a class schedule, we can begin setting up atte
 First, find the family record and select a child. On the child details page, select the classroom where the class is held, in the _Assign to Class_ control:
 
 ![Schedule a Class](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/schedule-class.png)
+
+When the _Classroom_ is changed in the dropdown, the values in the _Classroom Schedule_ dropdown will change to match those classes that are linked to that classroom.
+
+The _Begin Date_ is the first date for which the system will check attendance for that child in that class.
+
+When you click _Schedule Class_, a record will appear in the _Class Schedule_ control above:
+
+![Class Schedule](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/class-attendance-setup.png)
+
+The first two fields, _Classroom_ and _Class_ are read-only. The _Begin Date_ was set in the previous step, but can be modified here. Entering an _End Date_ will tell the system the date after which it should no longer assume that the child will be attending this class.
+
+You may notice that the checkboxes for the days of the week match those of the class. By default, a child is always scheduled to attend each day the class is held. If you have a special case, for example, if this child were not scheduled to attend on Fridays, simply uncheck that box. (You could also do the reverse and schedule the child to attend for days when class is not scheduled to be held, but this would be unusual.)
+
+At this point, we can take attendance by going to _Options_ and selecting _Attendance_:
+
+![Setting the Attendance Date](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/attendance-set-date.png)
