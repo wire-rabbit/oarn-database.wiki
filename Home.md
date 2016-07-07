@@ -35,3 +35,7 @@ This guide to the OARN database is for non-technical users of the program. It ma
 8. [Contact Log](https://github.com/wire-rabbit/oarn-database/wiki/Contact-Log)
 
     _Contact log details and notes_
+
+9. [Classrooms, Classes, and Attendance](https://github.com/wire-rabbit/oarn-database/wiki/Attendance)
+
+    _Setting up classrooms, class schedules, and taking attendance_
