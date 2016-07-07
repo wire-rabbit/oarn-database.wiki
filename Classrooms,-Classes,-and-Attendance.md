@@ -40,7 +40,7 @@ When you click _Schedule Class_, a record will appear in the _Class Schedule_ co
 
 The first two fields, _Classroom_ and _Class_ are read-only. The _Begin Date_ was set in the previous step, but can be modified here. Entering an _End Date_ will tell the system the date after which it should no longer assume that the child will be attending this class.
 
-You may notice that the checkboxes for the days of the week match those of the class. By default, a child is always scheduled to attend each day the class is held. If you have a special case, for example, if this child were not scheduled to attend on Fridays, simply uncheck that box. (You could also do the reverse and schedule the child to attend for days when class is not scheduled to be held, but this would be unusual.)
+You may notice that the checkboxes for the days of the week match those of the class. By default, a child is always scheduled to attend each day the class is held. If you have a special case, if this child were not scheduled to attend on Fridays, for example, simply uncheck that box. (You could also do the reverse and schedule the child to attend for days when class is not scheduled to be held, but this would be unusual.)
 
 At this point, we can take attendance by going to _Options_ and selecting _Attendance_:
 
