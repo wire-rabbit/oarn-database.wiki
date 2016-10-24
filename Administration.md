@@ -22,3 +22,15 @@ Each field is required:
 * User Is Active: if unchecked, the user account will still be created but not able to log in.
 
 * Add User to Staff Dropdowns: if checked, the new user's name will be added to the dropdown lists for things like case managers and home visits.
+
+### Managing Existing Users
+
+In the toolbar, click _Options_ and select _Manage Users_. In the window that appears, near the bottom, click the triangle next to _Modify Existing Users_. This will expand that section, showing you these controls:
+
+![Modify Users](https://github.com/wire-rabbit/oarn-database/blob/master/wiki-images/modify-user.png)
+
+All of the user accounts you have modify-rights to will appear in the _Select User to Modify_ dropdown list. When you select a user, their details will appear in the control fields.
+
+Each of these fields follows the same rules as when creating a new user (see above).
+
+If you do not want to change the user's password, leave _Password_ and _Confirm Password_ blank. Their password will only be changed if these two fields are completed. Remember that best practice is to require that the user change his or her password on their next logon.
