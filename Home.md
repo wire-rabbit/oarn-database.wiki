@@ -39,3 +39,7 @@ This guide to the OARN database is for non-technical users of the program. It ma
 9. [Classrooms, Classes, and Attendance](https://github.com/wire-rabbit/oarn-database/wiki/Attendance)
 
     _Setting up classrooms, class schedules, and taking attendance_
+
+10. [Administration] (https://github.com/wire-rabbit/oarn-database/wiki/Administration)
+
+    _Creating new users and managing existing users_
