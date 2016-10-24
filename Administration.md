@@ -39,6 +39,8 @@ Each of these fields follows the same rules as when creating a new user (see abo
 
 If you do not want to change the user's password, leave _Password_ and _Confirm Password_ blank. Their password will only be changed if these two fields are completed. Remember that best practice is to require that the user change his or her password on their next logon.
 
+You can immediately disable an account by unchecking _User Is Active_.
+
 To confirm your changes, click _Modify User Account_.
 
 **Note:** You may have noticed that the _Role_ field does not appear in the _Modify Existing Users_ section. Not all user accounts belong to staff and many staff in the dropdown lists do not have user accounts. This means that there is no direct link between a user account and their name in dropdown lists of staff. It is possible to add their name to these lists when the account is created, but the dropdown itself needs to be modified to change their details. That will be available in a future version of the database, but for now any changes to the staff dropdown lists should be sent to the database administrator.
