@@ -2,7 +2,7 @@
 
 ### Creating a New User
 
-In the toolbar, click _Options_ and select _Manage Users_. There are two sections in the window that appears. Along the top you will see _Create New User_ and at the bottom, _Modify Existing Users_. These are drawers that open and close when you click the triangles at the right. 
+In the toolbar, click _Options_ and select _Manage Users_. There are two sections in the window that appears. Along the top you will see _Create New User_ and, at the bottom, _Modify Existing Users_. These are drawers that open and close when you click the triangles at the right. 
 
 The _Create New User_ view will be open when the window first appears:
 
